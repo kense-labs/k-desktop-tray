@@ -1,6 +1,6 @@
 package {
     name = "desktop_tray"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1323 K 系统托盘 (用户界面 / 桌面应用)"
