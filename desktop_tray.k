@@ -1,7 +1,7 @@
 namespace desktop_tray;
 
 import std;
-import .internal.core;
+import .internal.desktop_tray_core;
 
 struct TrayHost {
     alive:     bool = true,
@@ -29,7 +29,7 @@ fn add_icon(tray: TrayHost&, icon_px: i64) -> TrayResult {
     if !tray.alive {
         return TrayResult { ok: false, rc: 1, count: tray.count, .. };
     }
-    if !core::valid_icon_px(icon_px) {
+    if !desktop_tray_core::valid_icon_px(icon_px) {
         return TrayResult { ok: false, rc: 2, count: tray.count, .. };
     }
     if tray.count >= tray.max_icons {
