@@ -1,6 +1,6 @@
 # k-desktop-tray
 
-K1323 · 系统托盘 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1323 · 系统托盘 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 系统托盘图标生命周期管理器，校验窗口上下文活跃态、图标尺寸与容量上限并在关闭后禁止再派发托盘回调。
 
@@ -11,7 +11,7 @@ K1323 · 系统托盘 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import desktop_tray;`：
 
 ```sh
-k add kense-labs/k-desktop-tray --version "^0.1.0"
+k add kense-labs/k-desktop-tray --version "^0.1.1"
 k lock
 k audit
 ```
