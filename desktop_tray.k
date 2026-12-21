@@ -17,7 +17,7 @@ struct TrayResult {
     count:   i64  = 0,
 }
 
-fn tray_diagnostic(rc: i64) -> const u8[:] {
+inline fn tray_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "tray_session_closed"; }
     if rc == 2 { return "unsupported_icon_size"; }
@@ -25,7 +25,7 @@ fn tray_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn add_icon(tray: TrayHost&, icon_px: i64) -> TrayResult {
+inline fn add_icon(tray: TrayHost&, icon_px: i64) -> TrayResult {
     if !tray.alive {
         return TrayResult { ok: false, rc: 1, count: tray.count, .. };
     }
